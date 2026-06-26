@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Sanskar Srivastava Banner" width="100%"/>
+<img src="./assets/header_.png" alt="Sanskar Srivastava Banner" width="100%"/>
 
 # Hi there 👋 I'm Sanskar Srivastava
 
