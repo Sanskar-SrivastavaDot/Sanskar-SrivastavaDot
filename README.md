@@ -123,13 +123,7 @@ AI-powered public grievance management platform built using the MERN stack.
 
 ---
 
-## 🏅 GitHub Trophies
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Sanskar-SrivastavaDot&theme=tokyonight&no-frame=true&column=7"/>
-</p>
-
----
 
 ## 📫 Connect With Me
 
