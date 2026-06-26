@@ -9,16 +9,16 @@
 Building scalable backend systems and AI-powered applications that solve real-world problems.
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/Sanskar-SrivastavaDot">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/chhitiz-srivastava-6a4540191">
+  <a href="https://www.linkedin.com/in/sanskar-srivastava2006">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://leetcode.com/YOUR_USERNAME">
+  <a href="https://leetcode.com/Sanskar_Srivastava2006">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
-  <a href="https://codeforces.com/profile/YOUR_USERNAME">
+  <a href="https://codeforces.com/profile/srivastavasanskar4444">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge"/>
   </a>
 </p>
@@ -86,11 +86,11 @@ AI-powered public grievance management platform built using the MERN stack.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sanskar-SrivastavaDot&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanskar-SrivastavaDot&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Sanskar-SrivastavaDot&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -118,7 +118,7 @@ AI-powered public grievance management platform built using the MERN stack.
 ## 📈 Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanskar-SrivastavaDot&theme=tokyo-night&hide_border=true"/>
 </p>
 
 ---
@@ -126,7 +126,7 @@ AI-powered public grievance management platform built using the MERN stack.
 ## 🏅 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Sanskar-SrivastavaDot&theme=tokyonight&no-frame=true&column=7"/>
 </p>
 
 ---
@@ -134,7 +134,7 @@ AI-powered public grievance management platform built using the MERN stack.
 ## 📫 Connect With Me
 
 <p align="center">
-<a href="https://www.linkedin.com/in/chhitiz-srivastava-6a4540191">
+<a href="https://www.linkedin.com/in/Sanskar_Srivastava2006">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
@@ -142,7 +142,7 @@ AI-powered public grievance management platform built using the MERN stack.
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/Sanskar-SrivastavaDot">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 </p>
@@ -153,6 +153,6 @@ AI-powered public grievance management platform built using the MERN stack.
 
 > *"Build. Learn. Iterate."*
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=0e75b6"/>
+<img src="https://komarev.com/ghpvc/?username=Sanskar-SrivastavaDot&style=for-the-badge&color=0e75b6"/>
 
 </div>
