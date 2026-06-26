@@ -9,16 +9,16 @@
 Building scalable backend systems and AI-powered applications that solve real-world problems.
 
 <p align="center">
-  <a href="https://github.com/Sanskar-SrivastavaDot" target=_blank>
+  <a href="https://github.com/Sanskar-SrivastavaDot" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/sanskar-srivastava2006" target=_blank>
+  <a href="https://www.linkedin.com/in/sanskar-srivastava2006" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://leetcode.com/Sanskar_Srivastava2006" target=_blank>
+  <a href="https://leetcode.com/Sanskar_Srivastava2006" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
-  <a href="https://codeforces.com/profile/srivastavasanskar4444" target=_blank>
+  <a href="https://codeforces.com/profile/srivastavasanskar4444" target="_blank">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge"/>
   </a>
 </p>
@@ -128,15 +128,15 @@ AI-powered public grievance management platform built using the MERN stack.
 ## 📫 Connect With Me
 
 <p align="center">
-<a href="https://www.linkedin.com/in/Sanskar_Srivastava2006" target=_blank>
+<a href="https://www.linkedin.com/in/Sanskar_Srivastava2006" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="mailto:srivastavasanskar31@gmail.com" target=_blank>
+<a href="mailto:srivastavasanskar31@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/Sanskar-SrivastavaDot" target=_blank>
+<a href="https://github.com/Sanskar-SrivastavaDot" target="_blank">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 </p>
